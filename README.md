@@ -29,7 +29,7 @@ Most of my code is private because it runs real businesses (including mine). The
 
 * I host [Starborn Labs](https://starbornlabs.com), a podcast on story, mindset and spirit.
 * I co founded [Starborn](https://star-born.com), a streetwear brand.
-* I write about AI, marketing and building a life with intention on [Substack](https://substack.com/@ignacioguerrero1).
+* I write about AI, marketing and building a life with intention on [Medium](https://medium.com/@ignacio-guerrero) and [Substack](https://substack.com/@ignacioguerrero1).
 * I study Business Communications at University Canada West.
 
 ## How I work
